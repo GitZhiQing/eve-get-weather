@@ -1,6 +1,6 @@
-# eve + DeepSeek 天气 Agent Demo
+# Get Weather — An eve Agent Demo
 
-一个最小 demo，展示如何用 [Vercel eve](https://eve.dev/) 接入**第三方模型服务**（[DeepSeek](https://www.deepseek.com/)）构建一个带工具调用的简单 Agent。
+一个最小 demo，展示如何用 [Vercel eve](https://vercel.com/eve) 接入**第三方模型服务**（[DeepSeek](https://www.deepseek.com/)）构建一个带工具调用的简单 Agent。
 
 Agent 收到天气相关问题时，会调用自定义的 `get_weather` 工具获取真实天气数据，再用自然语言回答。
 
@@ -71,11 +71,11 @@ export default defineAgent({
 
 ## 脚本
 
-| 命令 | 说明 |
-|---|---|
-| `npm run dev` | 启动开发服务（TUI + HTTP API） |
-| `npm run build` | 构建生产产物（Nitro server） |
-| `npm run typecheck` | 类型检查 |
+| 命令                | 说明                           |
+| ------------------- | ------------------------------ |
+| `npm run dev`       | 启动开发服务（TUI + HTTP API） |
+| `npm run build`     | 构建生产产物（Nitro server）   |
+| `npm run typecheck` | 类型检查                       |
 
 ## 许可证
 
